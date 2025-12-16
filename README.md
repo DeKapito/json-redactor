@@ -14,7 +14,7 @@ Run the tool directly with `uv`:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/json-redactor.git
+git clone https://github.com/DeKapito/json-redactor.git
 cd json-redactor
 
 # Run with uv (no installation needed)
